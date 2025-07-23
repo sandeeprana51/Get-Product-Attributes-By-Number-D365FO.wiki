@@ -12,34 +12,7 @@
 </li>
 </ul>
 <hr>
-<h2>📋 <strong>Contents</strong></h2>
-<ul>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#project-overview">Project Overview</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#solution-architecture">Solution Architecture</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#sql-stored-procedure-usage">SQL Stored Procedure Usage</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#x-integration">X++ Integration</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#sample-temp-table-design">Sample Temp Table Design</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#best-practices">Best Practices</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#faq">FAQ</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/c/68805787-abb0-800e-9efc-60e5bf660b9a#references">References</a></p>
-</li>
-</ul>
-<hr>
+
 <h2>📝 <strong>Project Overview</strong></h2>
 <p>Managing product attributes in D365 F&amp;O is essential for advanced reporting, integrations, and flexible business logic. This project provides:</p>
 <ul>
@@ -203,10 +176,10 @@ A: Any version using EcoRes tables and supporting standard SQL/X++ integration p
 <h1>🚀 Start Here!</h1>
 <ul>
 <li>
-<p><a href="https://chatgpt.com/blob/main/docs/SQL-Product-Attributes.md">SQL Product Attributes Page</a></p>
+<p><a href="https://github.com/sandeeprana51/Get-Product-Attributes-By-Number-D365FO/blob/main/docs/SQL-Product-Attributes.md">SQL Product Attributes Page</a></p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/blob/main/docs/XPP-Product-Attributes.md">X++ Product Attributes Page</a></p>
+<p><a href="https://github.com/sandeeprana51/Get-Product-Attributes-By-Number-D365FO/blob/main/docs/XPP-Product-Attributes.md">X++ Product Attributes Page</a></p>
 </li>
 </ul>
 <hr>
